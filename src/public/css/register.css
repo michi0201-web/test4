@@ -1,0 +1,122 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+/* ヘッダー */
+header {
+  background-color: #000;
+  padding: 10px 20px;
+}
+header img {
+  height: 40px;
+}
+
+/* コンテナ */
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+/* フォーム */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+label {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #333;
+  border-radius: 3px;
+}
+
+button {
+  background-color: #000;
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.login-link {
+  margin-top: 15px;
+}
+.login-link a {
+  color: #0000ee;
+  text-decoration: none;
+}
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+.form__error {
+  color: red;
+}
+
+/* ========================= */
+/* レスポンシブデザイン対応 */
+/* ========================= */
+
+/* タブレット (768px〜850px) */
+@media (min-width: 768px) and (max-width: 850px) {
+  .container {
+    max-width: 500px;
+    padding: 25px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  input {
+    font-size: 15px;
+    padding: 9px;
+  }
+  button {
+    font-size: 15px;
+    padding: 11px;
+  }
+}
+
+/* PC (1400px〜1540px) */
+@media (min-width: 1400px) and (max-width: 1540px) {
+  .container {
+    max-width: 700px;
+    padding: 40px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  input {
+    font-size: 18px;
+    padding: 14px;
+  }
+  button {
+    font-size: 18px;
+    padding: 14px;
+  }
+}
